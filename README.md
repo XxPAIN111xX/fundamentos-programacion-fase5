@@ -3,7 +3,7 @@
 **Problema 1. Clasificación del nivel de compromiso por sesión**
 
 - **Estudiante** — Diego Andrés Prieto Muñoz
-- **Grupo** — 1211
+- **Grupo** — 1020
 - **Programa** — Ingeniería Electrónica
 - **Centro** — FES Iztacala
 
