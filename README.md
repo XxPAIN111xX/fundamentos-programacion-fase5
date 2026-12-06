@@ -5,7 +5,7 @@
 - **Estudiante** — Diego Andrés Prieto Muñoz
 - **Grupo** — 1020
 - **Programa** — Ingeniería Electrónica
-- **Centro** — FES Iztacala
+- **Centro** — CCAV Zipaquirá
 
 ## Descripción
 
